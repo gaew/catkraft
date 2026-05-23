@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CatKraft | Prototype • Electronics • Microcontroller • Application • 3D Print</title>
+  <meta name="description" content="CatKraft บริษัทรับทำต้นแบบ ออกแบบวงจรไฟฟ้า ไมโครคอนโทรลเลอร์ เขียนโปรแกรม แอปพลิเคชัน เขียนแบบขึ้นรูป และ 3D Print เพื่อตอบโจทย์นวัตกรรม" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="#home" aria-label="CatKraft Home">
+        <span class="brand-mark">CK</span>
+        <span>CatKraft</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#services">บริการ</a>
+        <a href="#process">ขั้นตอนงาน</a>
+        <a href="#portfolio">ตัวอย่างงาน</a>
+        <a href="#contact" class="nav-cta">ติดต่อเรา</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Innovation Prototype Studio</p>
+          <h1>เปลี่ยนไอเดียให้เป็นต้นแบบจริง ด้วยทีมออกแบบครบวงจร</h1>
+          <p class="hero-subtitle">
+            CatKraft รับทำต้นแบบ ออกแบบวงจรไฟฟ้า ไมโครคอนโทรลเลอร์ เขียนโปรแกรม แอปพลิเคชัน เขียนแบบขึ้นรูป และ 3D Print สำหรับงานนวัตกรรม งานวิจัย และผลิตภัณฑ์ทดลอง
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">เริ่มปรึกษาโปรเจกต์</a>
+            <a href="#services" class="btn btn-secondary">ดูบริการ</a>
+          </div>
+          <div class="stats">
+            <div><strong>PCB</strong><span>วงจรและระบบควบคุม</span></div>
+            <div><strong>IoT</strong><span>ESP32 / Sensor / Cloud</span></div>
+            <div><strong>3D</strong><span>CAD / Print / Prototype</span></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="ภาพรวมบริการ CatKraft">
+          <div class="device-card top-card">
+            <span class="icon">⚡</span>
+            <div>
+              <h3>Electronics Design</h3>
+              <p>ออกแบบวงจร ควบคุม มอเตอร์ เซนเซอร์ และระบบ IoT</p>
+            </div>
+          </div>
+          <div class="device-visual">
+            <div class="chip">MCU</div>
+            <div class="line line-a"></div>
+            <div class="line line-b"></div>
+            <div class="line line-c"></div>
+            <div class="node n1"></div><div class="node n2"></div><div class="node n3"></div>
+          </div>
+          <div class="device-card bottom-card">
+            <span class="icon">🧩</span>
+            <div>
+              <h3>Prototype Ready</h3>
+              <p>ขึ้นรูปชิ้นงาน ทดสอบ และปรับแก้จนพร้อมนำเสนอ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What We Do</p>
+          <h2>บริการของ CatKraft</h2>
+          <p>รองรับตั้งแต่แนวคิดแรก จนถึงต้นแบบที่จับต้องและทดลองใช้งานได้</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><span>🔧</span><h3>Prototype Development</h3><p>พัฒนาต้นแบบเพื่อทดสอบแนวคิด สาธิตงานวิจัย หรือเตรียมต่อยอดเป็นผลิตภัณฑ์</p></article>
+          <article class="service-card"><span>⚙️</span><h3>Electronic Circuit Design</h3><p>ออกแบบวงจรไฟฟ้า PCB ระบบเซนเซอร์ ระบบควบคุม และชุดทดลองเฉพาะทาง</p></article>
+          <article class="service-card"><span>🤖</span><h3>Microcontroller & IoT</h3><p>พัฒนา Firmware สำหรับ ESP32, Arduino, Raspberry Pi, BLE, Wi‑Fi, MQTT และระบบเก็บข้อมูล</p></article>
+          <article class="service-card"><span>💻</span><h3>Software & Application</h3><p>เขียนโปรแกรม เว็บแอป Dashboard ระบบฐานข้อมูล และแอปพลิเคชันสำหรับควบคุมอุปกรณ์</p></article>
+          <article class="service-card"><span>📐</span><h3>3D CAD Design</h3><p>เขียนแบบขึ้นรูป ออกแบบกล่อง ชิ้นส่วน กลไก และโครงสร้างสำหรับงานต้นแบบ</p></article>
+          <article class="service-card"><span>🖨️</span><h3>3D Printing</h3><p>พิมพ์ชิ้นงาน 3 มิติสำหรับทดสอบฟังก์ชัน งานนำเสนอ หรือประกอบระบบจริง</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section process">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">How We Work</p>
+          <h2>ขั้นตอนการทำงาน</h2>
+        </div>
+        <div class="timeline">
+          <div class="step"><b>01</b><h3>รับโจทย์และวิเคราะห์ความต้องการ</h3><p>คุยเป้าหมาย ฟังก์ชัน งบประมาณ ข้อจำกัด และรูปแบบการใช้งานจริง</p></div>
+          <div class="step"><b>02</b><h3>ออกแบบระบบ</h3><p>วางโครงสร้างวงจร โปรแกรม กลไก ชิ้นส่วน และแนวทางการทดสอบ</p></div>
+          <div class="step"><b>03</b><h3>สร้างต้นแบบ</h3><p>ประกอบวงจร เขียนโค้ด ขึ้นรูป 3D print และเชื่อมต่อระบบให้ทำงานร่วมกัน</p></div>
+          <div class="step"><b>04</b><h3>ทดสอบและส่งมอบ</h3><p>ปรับแก้ ตรวจสอบฟังก์ชัน จัดเตรียมไฟล์ และส่งมอบต้นแบบพร้อมคำแนะนำ</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <div class="container portfolio-box">
+        <div>
+          <p class="eyebrow">Use Cases</p>
+          <h2>เหมาะกับงานนวัตกรรมหลากหลายรูปแบบ</h2>
+          <p>เช่น อุปกรณ์ IoT, เครื่องมือทดลอง, ระบบตรวจวัด, อุปกรณ์ช่วยสอน, ชุดควบคุมอัตโนมัติ, หุ่นยนต์ขนาดเล็ก, กล่องอุปกรณ์เฉพาะทาง และต้นแบบสำหรับนำเสนอผลงาน</p>
+        </div>
+        <div class="portfolio-tags">
+          <span>IoT Device</span><span>Sensor System</span><span>Medical Innovation</span><span>Education Kit</span><span>Automation</span><span>3D Fixture</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>มีไอเดีย อยากทำต้นแบบ?</h2>
+          <p>ส่งรายละเอียดโปรเจกต์ ฟังก์ชันที่ต้องการ รูปตัวอย่าง หรือสเก็ตช์เบื้องต้น เพื่อประเมินแนวทางทำงานร่วมกัน</p>
+        </div>
+        <div class="contact-card">
+          <h3>CatKraft</h3>
+          <p><strong>Email:</strong> your-email@example.com</p>
+          <p><strong>Line:</strong> @catkraft</p>
+          <p><strong>Location:</strong> Thailand</p>
+          <a class="btn btn-primary full" href="mailto:your-email@example.com?subject=สอบถามงานต้นแบบ CatKraft">ส่งอีเมลสอบถาม</a>
+          <small>แก้ไขข้อมูลติดต่อในไฟล์ index.html ได้ทันที</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> CatKraft. All rights reserved.</p>
+      <p>Prototype • Electronics • Software • 3D Print</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
